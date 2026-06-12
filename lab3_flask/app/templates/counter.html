@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1 class="mb-3">Счётчик посещений</h1>
+<p class="lead">Количество посещений этой страницы в вашей текущей сессии:</p>
+<div class="counter-number text-primary" data-testid="counter-value">{{ visits }}</div>
+<p class="text-muted mt-3">Значение хранится в глобальном объекте <code>session</code> и считается отдельно для разных пользователей/браузеров.</p>
+{% endblock %}
